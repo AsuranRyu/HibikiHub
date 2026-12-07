@@ -18,7 +18,8 @@
       "titleId": "BLUS30463",
       "autoGithubRepo": "hmxmilohax/rock-band-3-deluxe",
       "baseGameDriveFileId": "",
-      "dlcDriveFileId": ""
+      "dlcDriveFileId": "",
+      "customConfigUrl": ""
     },
     {
       "id": "rb2dx",
@@ -27,7 +28,18 @@
       "titleId": "BLUS30147",
       "autoGithubRepo": "hmxmilohax/rock-band-2-deluxe",
       "baseGameDriveFileId": "",
-      "dlcDriveFileId": ""
+      "dlcDriveFileId": "",
+      "customConfigUrl": ""
+    },
+    {
+      "id": "ttt2",
+      "name": "Tekken Tag Tournament 2",
+      "category": "fighting",
+      "titleId": "BLUS31002",
+      "autoGithubRepo": "",
+      "baseGameDriveFileId": "",
+      "dlcDriveFileId": "",
+      "customConfigUrl": ""
     }
   ]
 }

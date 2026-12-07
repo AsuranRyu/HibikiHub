@@ -1,0 +1,33 @@
+{
+  "hubVersion": "1.0.0",
+  "rpcs3": {
+    "version": "pending",
+    "windowsUrl": "",
+    "linuxAppImageUrl": ""
+  },
+  "globalConfigs": {
+    "version": "1.0.0",
+    "downloadUrl": "",
+    "notes": "Perfiles base de controles y ajustes globales de RPCS3"
+  },
+  "games": [
+    {
+      "id": "rb3dx",
+      "name": "Rock Band 3 Deluxe",
+      "category": "5-fret",
+      "titleId": "BLUS30463",
+      "autoGithubRepo": "hmxmilohax/rock-band-3-deluxe",
+      "baseGameDriveFileId": "",
+      "dlcDriveFileId": ""
+    },
+    {
+      "id": "rb2dx",
+      "name": "Rock Band 2 Deluxe",
+      "category": "5-fret",
+      "titleId": "BLUS30147",
+      "autoGithubRepo": "hmxmilohax/rock-band-2-deluxe",
+      "baseGameDriveFileId": "",
+      "dlcDriveFileId": ""
+    }
+  ]
+}
